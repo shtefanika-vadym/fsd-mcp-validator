@@ -1,0 +1,15 @@
+{
+  "projectRoot": "../your-fsd-project",
+  "srcPath": "src",
+  "validators": {
+    "layer-hierarchy": { "enabled": true, "severity": "error" },
+    "cross-feature": { "enabled": true, "severity": "error" },
+    "public-api": { "enabled": true, "severity": "error" },
+    "naming": { "enabled": true, "severity": "warning" },
+    "structure": { "enabled": true, "severity": "warning" },
+    "config": { "enabled": true, "severity": "error" }
+  },
+  "requiredFolders": ["index.ts"],
+  "recommendedFolders": ["components", "types"],
+  "optionalFolders": ["hooks", "utils", "const", "schemas"]
+}
